@@ -1,0 +1,1 @@
+Pentru un automat finit nedeterminist si un cuvant dat, decideti daca acel cuvant apartine limbajului recunoscut de automat.
